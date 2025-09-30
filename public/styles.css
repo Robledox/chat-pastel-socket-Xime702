@@ -1,0 +1,177 @@
+/* 🌸 Estilo general kawaii */
+body { 
+    font-family: 'Nunito', sans-serif;
+    background: #fdeff2;
+    background-image: url("fresas.jpg"); /* Fondo con fresitas */
+    background-repeat: repeat;
+    background-size: 180px;
+    margin: 0;
+    padding: 0;
+}
+
+/* 🌸 Estilo especial para el título del chat */
+.titulo-chat {
+    background: #f9a8c4;   /* rosa pastel */
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 20px;
+    display: inline-block;
+    font-size: 16px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    margin: 10px auto;
+}
+
+
+/* 🌸 Panel de bienvenida */
+#panel-bienvenida {
+    padding: 20% 10%;
+    text-align: center;
+    background: rgba(255, 240, 246, 0.8);
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(209, 122, 158, 0.2);
+}
+
+/* 🌸 Usuario */
+#usuario {
+    color: #c94f7c;
+    font-weight: bold;
+    font-size: 20px;
+    border: 1px solid #f3c4d7;
+    background: #fff0f6;
+    border-radius: 8px;
+    padding: 8px;
+}
+
+/* 🌸 Input de nombre */
+#persona {
+    border: 1px solid #f3c4d7;
+    background: #fff0f6;
+    border-radius: 8px;
+    padding: 8px;
+}
+
+/* 🌸 Contenedor del chat */
+#app-chat {
+    max-width: 600px;
+    margin: 30px auto;
+    border: 1px solid #f3c4d7;
+    box-shadow: 1px 3px 5px rgba(200, 120, 150, 0.2);
+    border-radius: 12px;
+    background: rgba(255, 247, 250, 0.95);
+    padding: 15px;
+}
+
+/* 🌸 Ventana de mensajes */
+#ventana-mensajes {
+    height: 400px;
+    overflow-y: auto;
+    background: #fff0f6;
+    border: 1px solid #f3c4d7;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* 🌸 Mensajes estilo burbuja */
+#output p {
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 8px;
+    border-radius: 15px;
+    background: #ffe6f0;
+    color: #444;
+    max-width: 70%;
+    word-wrap: break-word;
+    font-size: 15px;
+    box-shadow: 0 3px 5px rgba(0,0,0,0.05);
+}
+
+/* 🌸 Nombre en mensajes */
+#output strong {
+    color: #d17a9e;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* 🌸 Cuando usuario está escribiendo */
+#escribiendo-mensaje p {
+    color: #a86c82;
+    font-size: 13px;
+    margin: 5px 20px;
+    font-style: italic;
+}
+
+/* 🌸 Inputs */
+input {
+    padding: 10px 20px;
+    box-sizing: border-box;
+    background: #fff0f6;
+    border: 1px solid #f3c4d7;
+    display: block;
+    width: 100%;
+    border-radius: 8px;
+    font-family: Nunito;
+    font-size: 16px;
+    margin: 8px 0;
+}
+input:focus { 
+    outline: 0; 
+    border-color: #d17a9e;
+    background: #ffe6f0;
+}
+
+/* 🌸 Botones kawaii */
+button {
+    background: #f9a8c4;
+    border: none;
+    border-radius: 25px;
+    padding: 12px;
+    font-size: 16px;
+    color: white;
+    width: 100%;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+}
+
+button:hover {
+    background: #f472b6;
+    transform: scale(1.05);
+}
+
+/* 🌸 Nube estilo globo */
+.nube {
+    background-color: #e6a4b4;
+    border-radius: 10px;
+    box-shadow: 0 0 6px #e0a9c0;
+    display: inline-block;
+    padding: 10px;
+    position: relative;
+    vertical-align: top;
+    color: #ffffff;
+    font-family: "Lucida Sans Unicode", "Lucida Grande", sans-serif;
+}
+
+.nube::before {
+    background-color: #e6a4b4;
+    content: "\\00a0";
+    display: block;
+    height: 16px;
+    position: absolute;
+    top: 11px;
+    transform: rotate(29deg) skew(-35deg);
+    width: 20px;
+}
+
+/* 🌸 Mensajes alineados */
+.mio {
+    background: #f9cbd3 !important;
+    float: right;
+    clear: both;
+}
+
+.otro {
+    background: #fff0f6 !important;
+    float: left;
+    clear: both;
+}
+
+
